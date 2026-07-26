@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database and instance files
+instance/
+
+# Environment variables
+empw.env
+
+# VS Code settings (optional)
+.vscode/
